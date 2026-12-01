@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-11-25
+   最終取得: 2026-12-01
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-11-25T13:41:31+09:00",
+  "updated": "2026-12-01T19:17:25+09:00",
   "lang": "en",
   "sources": [
     {
@@ -26,6 +26,22 @@ var NEWS_META = {
 };
 
 var NEWS = [
+  {
+    "id": "claudecode:2026-11-30",
+    "src": "claudecode",
+    "date": "2026-11-30",
+    "cat": "Release notes",
+    "catJa": "更新",
+    "title": "Claude Code の更新（11/30）",
+    "summary": "1 回リリース（v2.1.333〜v2.1.333）。新機能 45件・修正 98件・改善 125件。",
+    "bullets": [
+      "Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch",
+      "Added the ability for Claude to stop one running agent of a workflow while the others continue",
+      "Added CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1 to stop a slow PowerShell parser before its retry starts, so the two don't run together"
+    ],
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "srcJa": true
+  },
   {
     "id": "claudecode:2026-11-23",
     "src": "claudecode",
@@ -70,22 +86,6 @@ var NEWS = [
       "Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook",
       "Added a line under the error shown when your organization's policy blocks a request, saying how to continue: run /rewind and change the message, or run /clear",
       "Added a note for Claude when a sandboxed git checkout, git stash or autostash pull cannot update protected files such as those in .claude"
-    ],
-    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-    "srcJa": true
-  },
-  {
-    "id": "claudecode:2026-11-02",
-    "src": "claudecode",
-    "date": "2026-11-06",
-    "cat": "Release notes",
-    "catJa": "更新",
-    "title": "Claude Code の更新（11/2〜11/6）",
-    "summary": "3 回リリース（v2.1.317〜v2.1.319）。新機能 29件・修正 164件・改善 124件。",
-    "bullets": [
-      "Added support for MCP tasks in the terminal: when an MCP server runs a tool call as a task, Claude Code moves it to the background right away and tells Claude the result when it finishes",
-      "Added the CLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUND environment variable to make Claude Code wait for an MCP task inside its tool call instead of moving it to the background right away",
-      "Added permissions.denyInsteadOfPrompting setting: a tool call that would wait on a permission prompt is denied and the turn continues, in terminal sessions, subagents and teammates"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
