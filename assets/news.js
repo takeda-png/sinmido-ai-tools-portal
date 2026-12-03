@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-03
+   最終取得: 2026-12-04
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-03T02:07:23+09:00",
+  "updated": "2026-12-04T06:15:32+09:00",
   "lang": "en",
   "sources": [
     {
@@ -29,15 +29,15 @@ var NEWS = [
   {
     "id": "claudecode:2026-11-30",
     "src": "claudecode",
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "cat": "Release notes",
     "catJa": "更新",
-    "title": "Claude Code の更新（11/30〜12/1）",
-    "summary": "2 回リリース（v2.1.333〜v2.1.334）。新機能 50件・修正 211件・改善 290件。",
+    "title": "Claude Code の更新（11/30〜12/3）",
+    "summary": "4 回リリース（v2.1.333〜v2.1.336）。新機能 75件・修正 326件・改善 457件。",
     "bullets": [
-      "Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)",
-      "Added an Auto-compact window row to /config to see and change the size that /autocompact sets",
-      "Added placement: \"full\" and Client autoFocus so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its Client taking keys from the start"
+      "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console",
+      "Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console",
+      "Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run /login, once an admin has registered the /gateway-sign-in/callback address"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
@@ -141,6 +141,16 @@ var NEWS = [
     "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences"
   },
   {
+    "id": "anthropic:joint-statement-post-quantum-cryptography",
+    "src": "anthropic",
+    "date": "",
+    "cat": "",
+    "catJa": "ニュース",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "",
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+  },
+  {
     "id": "anthropic:ipo-close",
     "src": "anthropic",
     "date": "",
@@ -229,16 +239,6 @@ var NEWS = [
     "title": "AI for Science expands to foundations and research institutions",
     "summary": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
     "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
-  },
-  {
-    "id": "anthropic:2026-usage-policy-update",
-    "src": "anthropic",
-    "date": "",
-    "cat": "",
-    "catJa": "ニュース",
-    "title": "2026 Usage Policy update",
-    "summary": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
-    "url": "https://www.anthropic.com/news/2026-usage-policy-update"
   },
   {
     "id": "anthropic:2026-us-midterms",
