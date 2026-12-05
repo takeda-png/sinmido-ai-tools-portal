@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-04
+   最終取得: 2026-12-05
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-04T06:15:32+09:00",
+  "updated": "2026-12-05T12:12:58+09:00",
   "lang": "en",
   "sources": [
     {
@@ -29,15 +29,15 @@ var NEWS = [
   {
     "id": "claudecode:2026-11-30",
     "src": "claudecode",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "cat": "Release notes",
     "catJa": "更新",
-    "title": "Claude Code の更新（11/30〜12/3）",
-    "summary": "4 回リリース（v2.1.333〜v2.1.336）。新機能 75件・修正 326件・改善 457件。",
+    "title": "Claude Code の更新（11/30〜12/4）",
+    "summary": "5 回リリース（v2.1.333〜v2.1.337）。新機能 80件・修正 390件・改善 508件。",
     "bullets": [
-      "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console",
-      "Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console",
-      "Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run /login, once an admin has registered the /gateway-sign-in/callback address"
+      "Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown",
+      "Added /plugin install <git address> in the terminal: type or paste a git@, https:// or owner/repo address to install a plugin and use it right away",
+      "Added picture cards for mods: in the terminal, a Button can hold Box and Image elements as one control"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
