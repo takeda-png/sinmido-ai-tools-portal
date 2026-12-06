@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-05
+   最終取得: 2026-12-06
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-05T12:12:58+09:00",
+  "updated": "2026-12-06T11:52:48+09:00",
   "lang": "en",
   "sources": [
     {
@@ -151,6 +151,16 @@ var NEWS = [
     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
   },
   {
+    "id": "anthropic:joint-statement-cryptography",
+    "src": "anthropic",
+    "date": "",
+    "cat": "",
+    "catJa": "ニュース",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "summary": "",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
     "id": "anthropic:ipo-close",
     "src": "anthropic",
     "date": "",
@@ -209,16 +219,6 @@ var NEWS = [
     "title": "Anthropic prices initial public offering",
     "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
-  },
-  {
-    "id": "anthropic:anthropic-cyber-mission",
-    "src": "anthropic",
-    "date": "",
-    "cat": "",
-    "catJa": "ニュース",
-    "title": "Introducing the Anthropic Cyber Mission",
-    "summary": "",
-    "url": "https://www.anthropic.com/news/anthropic-cyber-mission"
   },
   {
     "id": "anthropic:an-update-on-independent-evaluators",
