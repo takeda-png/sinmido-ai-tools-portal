@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-06
+   最終取得: 2026-12-07
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-06T11:52:48+09:00",
+  "updated": "2026-12-07T11:56:35+09:00",
   "lang": "en",
   "sources": [
     {
@@ -157,7 +157,7 @@ var NEWS = [
     "cat": "",
     "catJa": "ニュース",
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "summary": "",
+    "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
   },
   {
