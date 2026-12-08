@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-07
+   最終取得: 2026-12-08
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-07T11:56:35+09:00",
+  "updated": "2026-12-08T16:20:52+09:00",
   "lang": "en",
   "sources": [
     {
@@ -26,6 +26,22 @@ var NEWS_META = {
 };
 
 var NEWS = [
+  {
+    "id": "claudecode:2026-12-07",
+    "src": "claudecode",
+    "date": "2026-12-07",
+    "cat": "Release notes",
+    "catJa": "更新",
+    "title": "Claude Code の更新（12/7）",
+    "summary": "1 回リリース（v2.1.339〜v2.1.339）。新機能 7件・修正 29件・改善 87件。",
+    "bullets": [
+      "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
+      "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy",
+      "Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code#113656)"
+    ],
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "srcJa": true
+  },
   {
     "id": "claudecode:2026-11-30",
     "src": "claudecode",
@@ -70,22 +86,6 @@ var NEWS = [
       "Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login, Claude Code applies the organization's settings and uses its cloud provider or gateway",
       "Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts off in /config",
       "Added CLAUDE_CODE_FULL_SIGN_IN_LINK=1 to print the full sign-in link, if the short one shows an error or a script reads values from it"
-    ],
-    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-    "srcJa": true
-  },
-  {
-    "id": "claudecode:2026-11-09",
-    "src": "claudecode",
-    "date": "2026-11-13",
-    "cat": "Release notes",
-    "catJa": "更新",
-    "title": "Claude Code の更新（11/9〜11/13）",
-    "summary": "4 回リリース（v2.1.321〜v2.1.325）。新機能 22件・修正 304件・改善 226件。",
-    "bullets": [
-      "Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook",
-      "Added a line under the error shown when your organization's policy blocks a request, saying how to continue: run /rewind and change the message, or run /clear",
-      "Added a note for Claude when a sandboxed git checkout, git stash or autostash pull cannot update protected files such as those in .claude"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
