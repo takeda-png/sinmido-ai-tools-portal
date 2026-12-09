@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-08
+   最終取得: 2026-12-09
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-08T16:20:52+09:00",
+  "updated": "2026-12-09T15:16:27+09:00",
   "lang": "en",
   "sources": [
     {
@@ -29,15 +29,15 @@ var NEWS = [
   {
     "id": "claudecode:2026-12-07",
     "src": "claudecode",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "cat": "Release notes",
     "catJa": "更新",
-    "title": "Claude Code の更新（12/7）",
-    "summary": "1 回リリース（v2.1.339〜v2.1.339）。新機能 7件・修正 29件・改善 87件。",
+    "title": "Claude Code の更新（12/7〜12/8）",
+    "summary": "2 回リリース（v2.1.339〜v2.1.340）。新機能 10件・修正 58件・改善 130件。",
     "bullets": [
-      "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
-      "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy",
-      "Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code#113656)"
+      "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
+      "Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
+      "Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
