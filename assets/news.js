@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-09
+   最終取得: 2026-12-10
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-09T15:16:27+09:00",
+  "updated": "2026-12-10T19:04:04+09:00",
   "lang": "en",
   "sources": [
     {
@@ -29,15 +29,15 @@ var NEWS = [
   {
     "id": "claudecode:2026-12-07",
     "src": "claudecode",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "cat": "Release notes",
     "catJa": "更新",
-    "title": "Claude Code の更新（12/7〜12/8）",
-    "summary": "2 回リリース（v2.1.339〜v2.1.340）。新機能 10件・修正 58件・改善 130件。",
+    "title": "Claude Code の更新（12/7〜12/9）",
+    "summary": "3 回リリース（v2.1.339〜v2.1.341）。新機能 11件・修正 92件・改善 185件。",
     "bullets": [
+      "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
       "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
-      "Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
-      "Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript"
+      "Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
