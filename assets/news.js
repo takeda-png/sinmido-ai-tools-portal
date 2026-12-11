@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-10
+   最終取得: 2026-12-11
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-10T19:04:04+09:00",
+  "updated": "2026-12-11T20:15:12+09:00",
   "lang": "en",
   "sources": [
     {
@@ -29,15 +29,15 @@ var NEWS = [
   {
     "id": "claudecode:2026-12-07",
     "src": "claudecode",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "cat": "Release notes",
     "catJa": "更新",
-    "title": "Claude Code の更新（12/7〜12/9）",
-    "summary": "3 回リリース（v2.1.339〜v2.1.341）。新機能 11件・修正 92件・改善 185件。",
+    "title": "Claude Code の更新（12/7〜12/10）",
+    "summary": "4 回リリース（v2.1.339〜v2.1.345）。新機能 21件・修正 130件・改善 242件。",
     "bullets": [
-      "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
-      "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
-      "Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials"
+      "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again",
+      "Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code",
+      "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
@@ -121,6 +121,16 @@ var NEWS = [
     "url": "https://www.anthropic.com/news/roadshow-launch"
   },
   {
+    "id": "anthropic:risk-report-updates",
+    "src": "anthropic",
+    "date": "",
+    "cat": "",
+    "catJa": "ニュース",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
     "id": "anthropic:public-benefit-fund",
     "src": "anthropic",
     "date": "",
@@ -189,16 +199,6 @@ var NEWS = [
     "title": "Donating Agent Skills to the Agentic AI Foundation",
     "summary": "",
     "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
-  },
-  {
-    "id": "anthropic:distillation-defenses",
-    "src": "anthropic",
-    "date": "",
-    "cat": "",
-    "catJa": "ニュース",
-    "title": "Strengthening our defenses against distillation attacks",
-    "summary": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.",
-    "url": "https://www.anthropic.com/news/distillation-defenses"
   },
   {
     "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
