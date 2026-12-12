@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-11
+   最終取得: 2026-12-12
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-11T20:15:12+09:00",
+  "updated": "2026-12-12T20:37:22+09:00",
   "lang": "en",
   "sources": [
     {
@@ -29,15 +29,15 @@ var NEWS = [
   {
     "id": "claudecode:2026-12-07",
     "src": "claudecode",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "cat": "Release notes",
     "catJa": "更新",
-    "title": "Claude Code の更新（12/7〜12/10）",
-    "summary": "4 回リリース（v2.1.339〜v2.1.345）。新機能 21件・修正 130件・改善 242件。",
+    "title": "Claude Code の更新（12/7〜12/11）",
+    "summary": "5 回リリース（v2.1.339〜v2.1.346）。新機能 26件・修正 167件・改善 283件。",
     "bullets": [
-      "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again",
-      "Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code",
-      "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast"
+      "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+      "Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next",
+      "Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
