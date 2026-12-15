@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-12
+   最終取得: 2026-12-16
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-12T20:37:22+09:00",
+  "updated": "2026-12-16T00:51:13+09:00",
   "lang": "en",
   "sources": [
     {
@@ -26,6 +26,22 @@ var NEWS_META = {
 };
 
 var NEWS = [
+  {
+    "id": "claudecode:2026-12-14",
+    "src": "claudecode",
+    "date": "2026-12-14",
+    "cat": "Release notes",
+    "catJa": "更新",
+    "title": "Claude Code の更新（12/14）",
+    "summary": "1 回リリース（v2.1.347〜v2.1.347）。新機能 13件・修正 37件・改善 59件。",
+    "bullets": [
+      "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
+      "Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once",
+      "Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)"
+    ],
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "srcJa": true
+  },
   {
     "id": "claudecode:2026-12-07",
     "src": "claudecode",
@@ -70,22 +86,6 @@ var NEWS = [
       "Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names",
       "Added a PreSkillShellCommand hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start",
       "Added \"Always deliver\" to the prompt for held messages from other sessions"
-    ],
-    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-    "srcJa": true
-  },
-  {
-    "id": "claudecode:2026-11-16",
-    "src": "claudecode",
-    "date": "2026-11-20",
-    "cat": "Release notes",
-    "catJa": "更新",
-    "title": "Claude Code の更新（11/16〜11/20）",
-    "summary": "5 回リリース（v2.1.326〜v2.1.330）。新機能 38件・修正 531件・改善 387件。",
-    "bullets": [
-      "Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login, Claude Code applies the organization's settings and uses its cloud provider or gateway",
-      "Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts off in /config",
-      "Added CLAUDE_CODE_FULL_SIGN_IN_LINK=1 to print the full sign-in link, if the short one shows an error or a script reads values from it"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
