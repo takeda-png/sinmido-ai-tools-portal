@@ -9,7 +9,7 @@
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-16T00:51:13+09:00",
+  "updated": "2026-12-16T18:39:37+09:00",
   "lang": "en",
   "sources": [
     {
@@ -29,15 +29,15 @@ var NEWS = [
   {
     "id": "claudecode:2026-12-14",
     "src": "claudecode",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "cat": "Release notes",
     "catJa": "更新",
-    "title": "Claude Code の更新（12/14）",
-    "summary": "1 回リリース（v2.1.347〜v2.1.347）。新機能 13件・修正 37件・改善 59件。",
+    "title": "Claude Code の更新（12/14〜12/15）",
+    "summary": "2 回リリース（v2.1.347〜v2.1.348）。新機能 18件・修正 89件・改善 106件。",
     "bullets": [
-      "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
-      "Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once",
-      "Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)"
+      "Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image",
+      "Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it",
+      "Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP: with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
@@ -91,16 +91,6 @@ var NEWS = [
     "srcJa": true
   },
   {
-    "id": "anthropic:singapore-office-opening",
-    "src": "anthropic",
-    "date": "",
-    "cat": "",
-    "catJa": "ニュース",
-    "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-    "summary": "Anthropic opens its fifth Asia-Pacific office in Singapore and signs an MOU with the government on AI safety, evaluation, and responsible adoption.",
-    "url": "https://www.anthropic.com/news/singapore-office-opening"
-  },
-  {
     "id": "anthropic:s1-sec",
     "src": "anthropic",
     "date": "",
@@ -139,6 +129,16 @@ var NEWS = [
     "title": "Investing in the public benefit",
     "summary": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
     "url": "https://www.anthropic.com/news/public-benefit-fund"
+  },
+  {
+    "id": "anthropic:policy-principles-embedded-evaluators",
+    "src": "anthropic",
+    "date": "",
+    "cat": "",
+    "catJa": "ニュース",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
   },
   {
     "id": "anthropic:open-call-guest-investigators-life-sciences",
@@ -201,6 +201,16 @@ var NEWS = [
     "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
   },
   {
+    "id": "anthropic:disrupting-deceptive-recruitment-russia",
+    "src": "anthropic",
+    "date": "",
+    "cat": "",
+    "catJa": "ニュース",
+    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+    "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
     "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
     "src": "anthropic",
     "date": "",
@@ -239,15 +249,5 @@ var NEWS = [
     "title": "AI for Science expands to foundations and research institutions",
     "summary": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
     "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
-  },
-  {
-    "id": "anthropic:2026-us-midterms",
-    "src": "anthropic",
-    "date": "",
-    "cat": "",
-    "catJa": "ニュース",
-    "title": "Preparing for the 2026 US midterms",
-    "summary": "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.",
-    "url": "https://www.anthropic.com/news/2026-us-midterms"
   }
 ];
