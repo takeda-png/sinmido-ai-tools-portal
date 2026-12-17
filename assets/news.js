@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-16
+   最終取得: 2026-12-17
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-16T18:39:37+09:00",
+  "updated": "2026-12-17T10:58:43+09:00",
   "lang": "en",
   "sources": [
     {
@@ -29,15 +29,15 @@ var NEWS = [
   {
     "id": "claudecode:2026-12-14",
     "src": "claudecode",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "cat": "Release notes",
     "catJa": "更新",
-    "title": "Claude Code の更新（12/14〜12/15）",
-    "summary": "2 回リリース（v2.1.347〜v2.1.348）。新機能 18件・修正 89件・改善 106件。",
+    "title": "Claude Code の更新（12/14〜12/16）",
+    "summary": "5 回リリース（v2.1.347〜v2.1.351）。新機能 22件・修正 129件・改善 151件。",
     "bullets": [
-      "Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image",
-      "Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it",
-      "Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP: with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting"
+      "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues",
+      "Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin",
+      "Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
@@ -151,6 +151,16 @@ var NEWS = [
     "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences"
   },
   {
+    "id": "anthropic:model-hardware-standard-arm",
+    "src": "anthropic",
+    "date": "",
+    "cat": "",
+    "catJa": "ニュース",
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
     "id": "anthropic:joint-statement-post-quantum-cryptography",
     "src": "anthropic",
     "date": "",
@@ -229,16 +239,6 @@ var NEWS = [
     "title": "Anthropic prices initial public offering",
     "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
-  },
-  {
-    "id": "anthropic:an-update-on-independent-evaluators",
-    "src": "anthropic",
-    "date": "",
-    "cat": "",
-    "catJa": "ニュース",
-    "title": "An update on independent evaluators",
-    "summary": "Anthropic announces updates to embedding independent evaluators",
-    "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
   },
   {
     "id": "anthropic:ai-for-science-expands-foundations-research-institutions",
