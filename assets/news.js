@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-17
+   最終取得: 2026-12-18
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-17T10:58:43+09:00",
+  "updated": "2026-12-18T10:04:54+09:00",
   "lang": "en",
   "sources": [
     {
@@ -29,15 +29,15 @@ var NEWS = [
   {
     "id": "claudecode:2026-12-14",
     "src": "claudecode",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "cat": "Release notes",
     "catJa": "更新",
-    "title": "Claude Code の更新（12/14〜12/16）",
-    "summary": "5 回リリース（v2.1.347〜v2.1.351）。新機能 22件・修正 129件・改善 151件。",
+    "title": "Claude Code の更新（12/14〜12/17）",
+    "summary": "6 回リリース（v2.1.347〜v2.1.352）。新機能 32件・修正 185件・改善 197件。",
     "bullets": [
-      "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues",
-      "Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin",
-      "Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call"
+      "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request",
+      "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*)",
+      "Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
