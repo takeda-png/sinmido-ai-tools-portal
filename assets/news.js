@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-18
+   最終取得: 2026-12-19
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-18T10:04:54+09:00",
+  "updated": "2026-12-19T09:57:39+09:00",
   "lang": "en",
   "sources": [
     {
@@ -29,15 +29,15 @@ var NEWS = [
   {
     "id": "claudecode:2026-12-14",
     "src": "claudecode",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "cat": "Release notes",
     "catJa": "更新",
-    "title": "Claude Code の更新（12/14〜12/17）",
-    "summary": "6 回リリース（v2.1.347〜v2.1.352）。新機能 32件・修正 185件・改善 197件。",
+    "title": "Claude Code の更新（12/14〜12/18）",
+    "summary": "7 回リリース（v2.1.347〜v2.1.353）。新機能 40件・修正 256件・改善 255件。",
     "bullets": [
-      "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request",
-      "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*)",
-      "Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options"
+      "Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn",
+      "Added ctrl+x d to deny a blocked site or command and go on to the next prompt",
+      "Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE_CODE_IMAGE_THUMBNAILS=0 to turn them off"
     ],
     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
     "srcJa": true
