@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-19
+   最終取得: 2026-12-20
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-19T09:57:39+09:00",
+  "updated": "2026-12-20T09:17:36+09:00",
   "lang": "en",
   "sources": [
     {
@@ -121,16 +121,6 @@ var NEWS = [
     "url": "https://www.anthropic.com/news/risk-report-updates"
   },
   {
-    "id": "anthropic:public-benefit-fund",
-    "src": "anthropic",
-    "date": "",
-    "cat": "",
-    "catJa": "ニュース",
-    "title": "Investing in the public benefit",
-    "summary": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
-    "url": "https://www.anthropic.com/news/public-benefit-fund"
-  },
-  {
     "id": "anthropic:policy-principles-embedded-evaluators",
     "src": "anthropic",
     "date": "",
@@ -189,6 +179,16 @@ var NEWS = [
     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
     "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
     "url": "https://www.anthropic.com/news/ipo-close"
+  },
+  {
+    "id": "anthropic:expanding-safeguards-ai-research",
+    "src": "anthropic",
+    "date": "",
+    "cat": "",
+    "catJa": "ニュース",
+    "title": "Expanding our safeguards on AI research",
+    "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
   },
   {
     "id": "anthropic:expanding-partnership-gsa",
