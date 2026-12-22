@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-20
+   最終取得: 2026-12-22
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-20T09:17:36+09:00",
+  "updated": "2026-12-22T11:56:48+09:00",
   "lang": "en",
   "sources": [
     {
@@ -26,6 +26,22 @@ var NEWS_META = {
 };
 
 var NEWS = [
+  {
+    "id": "claudecode:2026-12-21",
+    "src": "claudecode",
+    "date": "2026-12-21",
+    "cat": "Release notes",
+    "catJa": "更新",
+    "title": "Claude Code の更新（12/21）",
+    "summary": "1 回リリース（v2.1.354〜v2.1.354）。新機能 11件・修正 78件・改善 71件。",
+    "bullets": [
+      "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+      "Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
+      "Added fast mode for Opus 5.6 on Google Cloud's Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed)"
+    ],
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "srcJa": true
+  },
   {
     "id": "claudecode:2026-12-14",
     "src": "claudecode",
@@ -75,20 +91,14 @@ var NEWS = [
     "srcJa": true
   },
   {
-    "id": "claudecode:2026-11-23",
-    "src": "claudecode",
-    "date": "2026-11-24",
-    "cat": "Release notes",
-    "catJa": "更新",
-    "title": "Claude Code の更新（11/23〜11/24）",
-    "summary": "2 回リリース（v2.1.331〜v2.1.332）。新機能 16件・修正 99件・改善 170件。",
-    "bullets": [
-      "Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names",
-      "Added a PreSkillShellCommand hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start",
-      "Added \"Always deliver\" to the prompt for held messages from other sessions"
-    ],
-    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-    "srcJa": true
+    "id": "anthropic:updating-claudes-constitution",
+    "src": "anthropic",
+    "date": "",
+    "cat": "",
+    "catJa": "ニュース",
+    "title": "Updating Claude’s constitution",
+    "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution"
   },
   {
     "id": "anthropic:s1-sec",
@@ -131,14 +141,14 @@ var NEWS = [
     "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
   },
   {
-    "id": "anthropic:open-call-guest-investigators-life-sciences",
+    "id": "anthropic:piloting-a-speed-limit",
     "src": "anthropic",
     "date": "",
     "cat": "",
     "catJa": "ニュース",
-    "title": "Open call for guest investigators in the life sciences",
-    "summary": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
-    "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences"
+    "title": "Piloting a speed limit on AI self-improvement",
+    "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
   },
   {
     "id": "anthropic:model-hardware-standard-arm",
@@ -219,16 +229,6 @@ var NEWS = [
     "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
     "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
-  },
-  {
-    "id": "anthropic:christopher-stubbs-joins-long-term-benefit-trust",
-    "src": "anthropic",
-    "date": "",
-    "cat": "",
-    "catJa": "ニュース",
-    "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-    "summary": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement. He has also advised the US government on national security and arms control. “I am honored to join Anthropic’s Long-Term Benefit Trust and to help the company deliver on its public benefit mission,” said Stubbs. “I use AI tools in my research every day and see what they make possible, and as an educator I have confronted some of the hard questions they raise. As a grandfather, I want to help ensure that AI is developed and deployed for the long-term benefit of humanity.” Stubbs is the Samuel C. Moncher Professor of Physics and of Astronomy at Harvard, where he served as Dean of Science from 2018 to 2024. In 1998, as a member of the High-Z Supernova Search Team, he helped discover the accelerating expansion of the universe, work that later earned the team the Breakthrough Prize in Fundamental Physics. He was also the inaugural project scientist for what is now the Vera C. Rubin Observatory, which started a 10-year survey of the southern sky in June. One of its aims is to study the accelerating expansion he helped discover. More recently, he’s written about how to keep AI-assisted research reproducible when models can give different answers to the same question. He’s a member of JASON, an independent group of scientists who have advised the US government on defense and technology since 1960. \"When Chris found evidence that the universe was expanding at a rate no one expected, he and his team followed the data even when it went against the prevailing wisdom of the field. As AI starts to transform how science itself is done, Chris’s intellectual honesty, rigor, and commitment to the truth are the values we want shaping the future of this technology, and I’m grateful he’s bringing his deep expertise to the Trust,\" said Daniela Amodei, Co-founder and President of Anthropic. Anthropic is a Public Benefit Corporation, which means we’re structured to balance commercial growth with our public benefit purpose. The Trust exists to help us hold that balance over the long term. It has the authority to appoint a majority of Anthropic’s board, and Trustees advise the board and our leadership on critical decisions, particularly those involving risks and societal impacts of AI. This week we published our first Public Benefit Report [link], a public account of how we’re working toward our mission and where we’re falling short. The Trustees helped define the five mission pillars it measures us against, and the report closes with their assessment of our progress to date. Subject to stockholder approval, we’ve also committed to setting aside a portion of Anthropic’s shares to Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows. “Anthropic's Public Benefit Report sets out what we’re all working toward: helping the world build powerful AI safely, and making sure the technology drives advances that meaningfully improve people’s lives and society as a whole,” added Neil Buddy Shah, Chair of the Long-Term Benefit Trust. “Both goals depend on a deep understanding of frontier science and leading with integrity. Not only has Chris worked on some of the hardest problems in science, but he has consistently been a high-integrity leader of large, complex, collaborative scientific endeavors across academia, government, and the national laboratories. That will be of great value to the Trust as we support Anthropic in developing AI for the long-term benefit of humanity.” Stubbs, the Trust’s first physicist, joins Shah, national security expert Richard Fontaine, and former Federal Reserve Chair Ben Bernanke. Trustees are independent of the company’s management and investors.",
-    "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust"
   },
   {
     "id": "anthropic:anthropic-prices-initial-public-offering",
