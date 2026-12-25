@@ -5,11 +5,11 @@
       GitHub Actions（.github/workflows/update-news.yml）が毎日つくり直します。
       手元で作り直すときは  python tools/fetch_news.py
 
-   最終取得: 2026-12-24
+   最終取得: 2026-12-25
    ========================================================================== */
 
 var NEWS_META = {
-  "updated": "2026-12-24T11:03:28+09:00",
+  "updated": "2026-12-25T10:59:25+09:00",
   "lang": "en",
   "sources": [
     {
@@ -29,11 +29,11 @@ var NEWS = [
   {
     "id": "claudecode:2026-12-21",
     "src": "claudecode",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "cat": "Release notes",
     "catJa": "更新",
-    "title": "Claude Code の更新（12/21〜12/23）",
-    "summary": "4 回リリース（v2.1.354〜v2.1.357）。新機能 11件・修正 78件・改善 74件。",
+    "title": "Claude Code の更新（12/21〜12/24）",
+    "summary": "5 回リリース（v2.1.354〜v2.1.358）。新機能 11件・修正 78件・改善 75件。",
     "bullets": [
       "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
       "Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
